@@ -14,19 +14,18 @@ body{
 }
 
 section{
-    
-    background-color: #ffffff;
     padding: 20px;
-    margin-top: 15px;
+    margin-top: 5px;
     border: 1px solid #dddddd;
 }
 
 header{
     display: flex;
     justify-content: space-between;
-    align-items:center;
-    padding: 15px 10px;
-    background-color: #F1F3F2;
+    min-height: 60px;
+    align-items: center;
+    background-color: #2e2c2c;
+    padding: 0 20px;
 }
 
 h1,h2,h3{
@@ -57,7 +56,6 @@ select{
 }
 
 
-
 .login-form {
     max-width: 600px;
     margin: 40px auto;
@@ -72,9 +70,13 @@ nav{
     gap: 25px;
 }
 
+.navigation{
+    margin: 0 auto;
+}
+
 nav a{
     text-decoration: none;
-    color: #52636A;
+    color: #ffffff;
     font-size: 20px;
     font-weight: bold;
     transition: color 0.3s ease;
@@ -83,11 +85,12 @@ nav a{
 nav a:hover{
     color: rgb(221, 165, 10);
 }
+
 .logo{
     font-size: 22px;
     font-weight: bold;
     color: #456F83;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.5px; 
 }
 
 .login-btn{
@@ -136,7 +139,7 @@ input[type="submit"]:hover{
 
 .course-card{
     width: 300px;
-    border: 1px solid #ddd;
+    border: 1px solid #949090;
     border-radius: 10px;
     overflow: hidden;
     cursor: pointer;
@@ -177,8 +180,8 @@ input[type="submit"]:hover{
 }
 
 .courses-container{
-    display: grid;
-    grid-template-columns: repeat(4,280px);
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 40px;
 }
