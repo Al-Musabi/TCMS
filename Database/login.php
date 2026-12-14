@@ -1,0 +1,53 @@
+<?php
+include('db_connect.php');
+
+if($_SERVER["REQUEST_METHOD"] == "POST")
+    {
+        $Email = mysqli_real_escape_string($conn,trim($_POST['email']));
+        $Pass = $_POST['password'];
+
+        $EmailQuery ="Select * from users where email ='$Email'";
+        $CheckUserIsExist =mysqli_query($conn,$EmailQuery);
+
+        if(mysqli_num_rows($CheckUserIsExist) == 1)
+            {
+                $User =mysqli_fetch_array($CheckUserIsExist);
+                if(password_verify($Pass,$User['Password']))
+                    {
+                        switch($User['Role'])
+                        {
+                            case 'Admin':
+                                header("Location: ../Admin/dashboard.html");
+                                exit();
+                                break;
+
+                            case 'Instructor':
+                                header("Location: ../Instructor/dashboard.html");
+                                exit();
+                                break;
+                                
+                            case 'Student':
+                                // header("Location: ../Instructor/dashboard.php"); in the future
+                                header("Location: ../index.html");
+                                exit();
+                                break;
+
+                        }
+                    }
+                    else{
+                        echo "
+                        <script> alert('Your Password Isn\'t Correct');
+                        window.history.back();
+                        </script>";
+                        exit();
+                    }
+            }
+            else{
+            echo "  <script>
+                    alert('This Account Dosen\'t Exist');
+                    window.history.back();
+                    </script>";
+                    exit();
+                }
+    }
+?>

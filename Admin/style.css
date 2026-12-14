@@ -20,9 +20,10 @@ header{
 }
 main{
     display: flex;
-    background-color: rgb(173, 41, 41);
+    background-color: rgb(255, 255, 255);
     flex:1;
 }
+
 
 .navbar{
     width: 250px;
@@ -37,6 +38,7 @@ main{
     color:#ecf0f1;
     text-decoration: none;
     padding: 10px;
+    margin-top: 10px;
     border-radius: 5px;
     background-color: #52877c;
     text-align: center;
@@ -47,11 +49,42 @@ main{
 }
 .content{
     flex:1;
-    padding: 30px;
+    padding: 35px;
     background-color: white;
 
 }
+label{
+    font-weight: bold;
+    display: inline-block;
+    width: 160px;
+    margin-bottom: 8px;
+}
 
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select{
+    width: 280px;
+    font-size: medium;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"]{
+    background-color: #28a745;
+    color: #ffffff;
+    width: 30%;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+input[type="submit"]:hover{
+    background-color: #218838;
+}
 footer{
     background-color: #222222;
     padding: 10px;

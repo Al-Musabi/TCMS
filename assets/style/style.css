@@ -42,7 +42,6 @@ label{
     width: 160px;
     margin-bottom: 8px;
 }
-
 input[type="text"],
 input[type="email"],
 input[type="password"],
@@ -54,6 +53,7 @@ select{
     border: 1px solid #ccc;
     border-radius: 4px;
 }
+
 
 
 .login-form {
