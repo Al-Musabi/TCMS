@@ -1,3 +1,12 @@
+<?php
+    session_start();
+    if(!isset($_SESSION['email']))
+        {
+            header("Location:LoginPage.php");
+            exit();
+        }
+?>
+
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -19,7 +28,7 @@
     <main>
         <section>
             <h2>Course Information:</h2>
-            <form action="#">
+            <form action="../Database/addcourse.php" method="post">
                  <p>
                     <label for="Course-Name">Course Name</label>
                     <input type="text" name="coursename" id="Course-Name" required>
@@ -44,7 +53,7 @@
 
                 <p>
                     <label for="Course-Descrp" style="vertical-align: top; margin: 10px 0;">Course Description</label>
-                    <textarea name="" id="Course-Descrp"></textarea>
+                    <textarea name="coursedescrp" id="Course-Descrp"></textarea>
                 </p>
 
                 <p>

@@ -1,20 +1,9 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <link rel="stylesheet" href="assets/style/style.css">
-</head>
-<body>
-    <header>
-        <nav class="navigation"> 
-            <a href="index.html">Home</a>
-            <a href="#">Courses</a>
-            <a href="#">Contact</a>
-            <a href="about.html">About</a>
-        </nav>
-    </header>
+<?php
+$current_page="login";
+$page_title ="Login Page";
+include 'header.php'
+
+?>
     <main>
         <section class="login-form">
             <p>
@@ -48,8 +37,3 @@
     </main>
 
     
-    <footer>
-        <p>All rights reserved to &copy; TCMS Team</p>
-    </footer>
-</body>
-</html>

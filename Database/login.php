@@ -1,4 +1,5 @@
 <?php
+session_start();
 include('db_connect.php');
 
 if($_SERVER["REQUEST_METHOD"] == "POST")
@@ -14,21 +15,34 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                 $User =mysqli_fetch_array($CheckUserIsExist);
                 if(password_verify($Pass,$User['Password']))
                     {
+                        
+                        $_SESSION['Full_Name'] =$User['FullName'];
+                        $_SESSION['Password'] =$User['Password'];
+                        $_SESSION['E_mail'] =$User['Email'];
+                        $_SESSION['Role'] =$User['Role'];
+                        $_SESSION['Phone'] =$User['Phone'];
+                        
                         switch($User['Role'])
                         {
                             case 'Admin':
-                                header("Location: ../Admin/dashboard.html");
+                                $_SESSION['User_ID'] =$User['UserID'];
+                                header("Location: ../Admin/dashboard.php");
                                 exit();
                                 break;
 
                             case 'Instructor':
-                                header("Location: ../Instructor/dashboard.html");
+                                $QuickQuery ="Select InstructorID from instructor";
+                                $Instructor =mysqli_fetch_array(mysqli_query($conn,$QuickQuery));
+                                $_SESSION['Instructor_ID'] =$User['InstructorID'];
+                                
+                                header("Location: ../Instructor/dashboard.php");
+                                $_SESSION['User_ID'] =$User['UserID'];
                                 exit();
                                 break;
                                 
                             case 'Student':
                                 // header("Location: ../Instructor/dashboard.php"); in the future
-                                header("Location: ../index.html");
+                                header("Location: ../index.php");
                                 exit();
                                 break;
 

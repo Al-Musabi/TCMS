@@ -1,29 +1,9 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Training Courses System</title>
-    <link rel="stylesheet" href="assets/style/style.css">
-</head>
-<body>
-    <header>
-        <div class="logo">
-            EduPlatform
-        </div>
-
-        <nav >
-            <a href="index.html">Home</a>
-            <a href="#">Courses</a>
-            <a href="#">Contact</a>
-            <a href="#">About</a>
-        </nav>
-
-        <div class="auth">   
-            <a href="login.html" class="login-btn">🔓 Login</a>
-            <a href="register.html" class="signup-btn">🆕 Sign Up</a>
-        </div>
-    </header>
+<?php
+$current_page ="index";
+$page_title="Training Courses System";
+include 'header.php';
+?>
+    
     <main>
         <section class="courses-section">
             <h2>Available Courses</h2>
@@ -124,9 +104,4 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <p>All rights reserved to &copy; TCMS Team</p>
-    </footer>
-</body>
-</html>
+<?php include 'footer.php';?>

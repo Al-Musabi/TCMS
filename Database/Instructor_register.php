@@ -38,11 +38,11 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
          if( mysqli_query($conn,$InstructorTableInsert))
                 {
                     echo "<script> alert('Insert New Instructor done sucessfully');
-                    window.location.href='../login.html';
+                    window.location.href='../LoginPage.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');
-                    window.location.href ='Add-Instructor.html';
+                    window.location.href ='Add-Instructor.php';
                     </script>";
                 }
             mysqli_close($conn);
