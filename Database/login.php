@@ -33,14 +33,15 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                             case 'Instructor':
                                 $QuickQuery ="Select InstructorID from instructor";
                                 $Instructor =mysqli_fetch_array(mysqli_query($conn,$QuickQuery));
-                                $_SESSION['Instructor_ID'] =$User['InstructorID'];
+                                $_SESSION['Instructor_ID'] =$Instructor['InstructorID'];
                                 
                                 header("Location: ../Instructor/dashboard.php");
-                                $_SESSION['User_ID'] =$User['UserID'];
+                               
                                 exit();
                                 break;
                                 
                             case 'Student':
+                                 $_SESSION['User_ID'] =$User['UserID'];
                                 // header("Location: ../Instructor/dashboard.php"); in the future
                                 header("Location: ../index.php");
                                 exit();

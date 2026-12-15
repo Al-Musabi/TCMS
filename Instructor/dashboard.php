@@ -1,8 +1,8 @@
 <?php
     session_start();
-    if(!isset($_SESSION['email']))
+    if(!isset($_SESSION['E_mail']))
         {
-            header("Location:LoginPage.php");
+            header("Location:../LoginPage.php");
             exit();
         }
 ?>
@@ -19,7 +19,7 @@
     <header>
 
         <nav >
-            <a href="#">Home Page</a>
+            <a href="../index.php">Home Page</a>
             <a href="#">My Courses</a>
             <a href="#">Add Course</a>
         </nav>

@@ -45,3 +45,4 @@ include 'header.php'
         </section>
     </main>
 
+<?php include 'footer.php';?>

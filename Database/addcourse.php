@@ -1,12 +1,7 @@
 <?php
 session_start();
-if(!isset($_SESSION['email']))
-        {
-            header("Location:LoginPage.php");
-            exit();
-        }
 
-        $InstructorID=$_SESSION['Instructor_ID'];
+$InstructorID=$_SESSION['Instructor_ID'];
 include 'db_connect.php';
 
 if($_SERVER['REQUEST_METHOD'] == 'Post')

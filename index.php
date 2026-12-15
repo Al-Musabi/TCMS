@@ -19,7 +19,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -32,7 +32,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -45,7 +45,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -58,7 +58,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -70,7 +70,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -83,7 +83,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>
@@ -96,7 +96,7 @@ include 'header.php';
                         <p>Instructor: John Doe</p>
                         <p>Duration: 8 weeks</p>
                         <p>Price: $299</p>
-                        <button>View Details</button>
+                        <a href="Payment.php">Enroll to Course</a>
 
                     </div>
                 </div>

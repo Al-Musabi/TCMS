@@ -10,12 +10,12 @@
     <header>
         <?php if($current_page!="index"){?>
         <nav class="navigation"> 
-            <a href="index.html">Home</a>
+            <a href="index.php">Home</a>
             <a href="#">Courses</a>
             <a href="#">Contact</a>
             <a href="about.html">About</a>
         </nav>
-        <?php}?>
+        <?php }?>
 
         <?php if($current_page=="index"){?>
         <div class="logo">
@@ -23,16 +23,16 @@
         </div>
 
         <nav >
-            <a href="index.html">Home</a>
+            <a href="index.php">Home</a>
             <a href="#">Courses</a>
             <a href="#">Contact</a>
-            <a href="#">About</a>
+            <a href="about.html">About</a>
         </nav>
 
         <div class="auth">   
-            <a href="login.html" class="login-btn">🔓 Login</a>
-            <a href="register.html" class="signup-btn">🆕 Sign Up</a>
+            <a href="LoginPage.php" class="login-btn">🔓 Login</a>
+            <a href="RegPage.php" class="signup-btn">🆕 Sign Up</a>
         </div>
-        <?php}?>
+        <?php }?>
     </header>
     
