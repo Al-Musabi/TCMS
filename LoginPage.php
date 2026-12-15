@@ -29,7 +29,7 @@ include 'header.php'
             </form>
 
             <p>Not registered?
-            <a href="register.html" style="text-decoration: none;">
+            <a href="RegPage.php" style="text-decoration: none;">
                 Create an account
             </a>
             </p>

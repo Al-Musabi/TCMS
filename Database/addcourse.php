@@ -1,11 +1,12 @@
 <?php
 session_start();
+$InstructorID = $_SESSION['Instructor_ID'];
 
-$InstructorID=$_SESSION['Instructor_ID'];
 include 'db_connect.php';
 
-if($_SERVER['REQUEST_METHOD'] == 'Post')
+if($_SERVER['REQUEST_METHOD'] == 'POST')
     {
+
         $CourseName =mysqli_real_escape_string($conn,trim($_POST['coursename']));
         $CoursePrice =mysqli_real_escape_string($conn,trim($_POST['courseprice']));
         $CourseHour =mysqli_real_escape_string($conn,trim($_POST['coursehour']));

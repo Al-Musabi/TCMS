@@ -164,19 +164,7 @@ textarea{
 .course-info{
     padding:15px;
 }
-div a{
-    width: 40%;
-    padding: 10px;
-    border:none;
-    border-radius: 6px;
-    background-color: #7f9dc7;
-    color: white;
-    cursor: pointer;
-}
 
-.course-card a:hover{
-    background-color: #2b3134;
-}
 
 .course-info h3{
     font-size: 20px;
@@ -187,6 +175,19 @@ div a{
     color:#000000;
     font-size: 16px;
     margin: 8px 0;
+}
+
+div a{
+    background-color: #28a745;
+    padding: 8px 20px;
+    color: #dae0e3;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+}
+div a:hover{
+    color: black;
+    background-color: #949090;
 }
 
 

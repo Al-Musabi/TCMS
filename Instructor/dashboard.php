@@ -28,7 +28,7 @@
     <main>
         <section>
             <h2>Course Information:</h2>
-            <form action="../Database/addcourse.php" method="post">
+            <form action="../Database/addcourse.php" method="Post">
                  <p>
                     <label for="Course-Name">Course Name</label>
                     <input type="text" name="coursename" id="Course-Name" required>
