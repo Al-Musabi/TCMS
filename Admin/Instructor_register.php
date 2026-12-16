@@ -1,5 +1,5 @@
 <?php
-include 'db_connect.php';
+include '../includes/db_connect.php';
 
 if($_SERVER['REQUEST_METHOD'] == 'POST')
     {
@@ -38,7 +38,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
          if( mysqli_query($conn,$InstructorTableInsert))
                 {
                     echo "<script> alert('Insert New Instructor done sucessfully');
-                    window.location.href='../LoginPage.php';
+                    window.location.href='../public/LoginPage.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');
