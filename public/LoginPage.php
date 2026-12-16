@@ -1,7 +1,7 @@
 <?php
 $current_page="login";
 $page_title ="Login Page";
-include 'header.php'
+include '../includes/header.php'
 
 ?>
     <main>
@@ -11,7 +11,7 @@ include 'header.php'
                 <p>Please Enter Your Email and Password :</p>
             </p>
 
-            <form action="Database/login.php" method="post">
+            <form action="login.php" method="post">
                 <p>
                 <label for="email">User Name</label>
                 <input type="text" name="email" id="email"  required>

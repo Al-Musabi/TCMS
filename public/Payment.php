@@ -1,7 +1,7 @@
 <?php
 $current_page="payment";
 $page_title ="Payment Page";
-include 'header.php'
+include '../includes/header.php'
 
 ?>
 
@@ -88,4 +88,4 @@ include 'header.php'
 
     </main>
 
- <?php include 'footer.php';?>  
+ <?php include '../includes/footer.php';?>  

@@ -2,7 +2,7 @@
     session_start();
     if(!isset($_SESSION['E_mail']))
         {
-            header("Location:../LoginPage.php");
+            header("Location:../public/LoginPage.php");
             exit();
         }
 ?>
@@ -13,13 +13,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
-    <link rel="stylesheet" href="../assets/style/style.css">
+    <link rel="stylesheet" href="../assets/style/PublicStyle.css">
 </head>
 <body>
     <header>
 
         <nav >
-            <a href="../index.php">Home Page</a>
+            <a href="../public/index.php">Home Page</a>
             <a href="#">My Courses</a>
             <a href="#">Add Course</a>
         </nav>
@@ -28,7 +28,7 @@
     <main>
         <section>
             <h2>Course Information:</h2>
-            <form action="../Database/addcourse.php" method="Post">
+            <form action="addcourse.php" method="Post">
                  <p>
                     <label for="Course-Name">Course Name</label>
                     <input type="text" name="coursename" id="Course-Name" required>

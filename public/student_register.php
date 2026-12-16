@@ -1,5 +1,5 @@
 <?php
-include 'db_connect.php';
+include '../includes/db_connect.php';
 
 if($_SERVER['REQUEST_METHOD'] == 'POST')
     {
@@ -18,7 +18,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
                 echo "
                 <script>
                     alert('this email already exist');
-                    window.history.back();
+                    window.location.href ='LoginPage.php';
                 </script>";
                 exit();
             }
@@ -38,7 +38,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
          if( mysqli_query($conn,$StudentTableInsert))
                 {
                     echo "<script> alert('Insert New Student done sucessfully');
-                    window.location.href='../LoginPage.php';
+                    window.location.href='LoginPage.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');

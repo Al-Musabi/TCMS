@@ -2,7 +2,7 @@
 session_start();
 $InstructorID = $_SESSION['Instructor_ID'];
 
-include 'db_connect.php';
+include '../includes/db_connect.php';
 
 if($_SERVER['REQUEST_METHOD'] == 'POST')
     {
@@ -19,11 +19,11 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
         if( mysqli_query($conn,$CourseQuery))
                 {
                     echo "<script> alert('Insert New Course done sucessfully');
-                    window.location.href='../index.php';
+                    window.location.href='../public/index.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');
-                    window.location.href ='../RegPage.php';
+                    window.location.href ='../public/RegPage.php';
                     </script>";
                 }
             mysqli_close($conn);

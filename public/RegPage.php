@@ -2,7 +2,7 @@
 $current_page="register";
 $page_title ="Register Page";
 
-include 'header.php'
+include '../includes/header.php'
 
 ?>
 
@@ -11,7 +11,7 @@ include 'header.php'
             <h1>New Student Registeration Form </h1>
             <p>Please enter your basic information to contact</p>
 
-            <form action="Database/student_register.php" method="post">
+            <form action="student_register.php" method="post">
                 <p>
                     <label for="Full-Name">Full Name</label>
                     <input type="text" name="fullname" id="Full-Name" required>
@@ -45,4 +45,4 @@ include 'header.php'
         </section>
     </main>
 
-<?php include 'footer.php';?>
+<?php include '../includes/footer.php';?>

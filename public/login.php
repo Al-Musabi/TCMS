@@ -1,6 +1,6 @@
 <?php
 session_start();
-include('db_connect.php');
+include('../includes/db_connect.php');
 
 if($_SERVER["REQUEST_METHOD"] == "POST")
     {
@@ -43,7 +43,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                             case 'Student':
                                  $_SESSION['User_ID'] =$User['UserID'];
                                 // header("Location: ../Instructor/dashboard.php"); in the future
-                                header("Location: ../index.php");
+                                header("Location: index.php");
                                 exit();
                                 break;
 

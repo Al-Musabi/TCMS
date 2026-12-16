@@ -1,7 +1,7 @@
 <?php
 $current_page ="index";
 $page_title="Training Courses System";
-include 'header.php';
+include '../includes/header.php';
 ?>
     
     <main>
@@ -12,7 +12,7 @@ include 'header.php';
 
                 
                 <div class="course-card">
-                    <img src="assets/images/AI.jfif" alt="AI Course">
+                    <img src="../assets/images/AI.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -25,7 +25,7 @@ include 'header.php';
                 </div>
 
                 <div class="course-card">
-                    <img src="assets/images/AI.jfif" alt="AI Course">
+                    <img src="../assets/images/AI.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -38,7 +38,7 @@ include 'header.php';
                 </div>
 
                 <div class="course-card">
-                    <img src="assets/images/CS.jfif" alt="AI Course">
+                    <img src="../assets/images/CS.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -51,7 +51,7 @@ include 'header.php';
                 </div>
 
                 <div class="course-card">
-                    <img src="assets/images/Design.jfif" alt="AI Course">
+                    <img src="../assets/images/Design.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -63,20 +63,7 @@ include 'header.php';
                     </div>
                 </div>
                 <div class="course-card">
-                    <img src="assets/images/Design.jfif" alt="AI Course">
-                    <div class="course-info">
-                        <h3>Artificial Intelligence</h3>
-                        <p>Learn the fundamentals of AI and its applications in various industries.</p>
-                        <p>Instructor: John Doe</p>
-                        <p>Duration: 8 weeks</p>
-                        <p>Price: $299</p>
-                        <a href="Payment.php">Enroll to Course</a>
-
-                    </div>
-                </div>
-
-                <div class="course-card">
-                    <img src="assets/images/CS.jfif" alt="AI Course">
+                    <img src="../assets/images/Design.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -89,7 +76,20 @@ include 'header.php';
                 </div>
 
                 <div class="course-card">
-                    <img src="assets/images/Design.jfif" alt="AI Course">
+                    <img src="../assets/images/CS.jfif" alt="AI Course">
+                    <div class="course-info">
+                        <h3>Artificial Intelligence</h3>
+                        <p>Learn the fundamentals of AI and its applications in various industries.</p>
+                        <p>Instructor: John Doe</p>
+                        <p>Duration: 8 weeks</p>
+                        <p>Price: $299</p>
+                        <a href="Payment.php">Enroll to Course</a>
+
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="../assets/images/Design.jfif" alt="AI Course">
                     <div class="course-info">
                         <h3>Artificial Intelligence</h3>
                         <p>Learn the fundamentals of AI and its applications in various industries.</p>
@@ -104,4 +104,4 @@ include 'header.php';
             </div>
         </section>
     </main>
-<?php include 'footer.php';?>
+<?php include '../includes/footer.php';?>
