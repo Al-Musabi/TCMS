@@ -51,6 +51,25 @@
 
            <section class="dashboard-content">
                 <section class="statistics">
+                    <article class="stat-card">
+                        <h3>Total Students</h3>
+                        <p>250</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <h3>Total Courses</h3>
+                        <p>20</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <h3>Total Instructor</h3>
+                        <p>3</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <h3>Total Enrollments</h3>
+                        <p>600</p>
+                    </article>
 
                 </section>
 

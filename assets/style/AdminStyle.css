@@ -71,3 +71,30 @@ aside nav a.active{
     color:#1e40af;
     font-weight:bold ;
 }
+
+.statistics{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.stat-card{
+    background-color:#ffffff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.stat-card h3{
+    font-size: 15px;
+    color: #64748b;
+    font-weight: normal;
+    margin: 0;
+}
+
+.stat-card p{
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 15px 0 0;
+}
