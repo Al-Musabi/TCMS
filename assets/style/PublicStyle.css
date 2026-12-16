@@ -147,9 +147,19 @@ textarea{
     display: flex;
     gap:15px;
 }
+.courses-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+
 
 .course-card{
-    width: 300px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     border: 1px solid #949090;
     border-radius: 10px;
     overflow: hidden;
@@ -177,27 +187,6 @@ textarea{
     margin: 8px 0;
 }
 
-div a{
-    background-color: #28a745;
-    padding: 8px 20px;
-    color: #dae0e3;
-    border-radius: 4px;
-    text-align: center;
-    text-decoration: none;
-}
-div a:hover{
-    color: black;
-    background-color: #949090;
-}
-
-
-
-.courses-container{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 40px;
-}
 
 footer{
     background-color: #222222;
