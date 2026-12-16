@@ -147,24 +147,17 @@ textarea{
     display: flex;
     gap:15px;
 }
-.courses-container{
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 25px;
-    align-items: stretch;
-}
-
-
-
 .course-card{
     display: flex;
     flex-direction: column;
-    height: 100%;
+    background-color: #dbeaf0;
+    width: 300px;
     border: 1px solid #949090;
     border-radius: 10px;
     overflow: hidden;
     cursor: pointer;
 }
+
 .course-card img{
     width: 100%;
     aspect-ratio: 16/9;
@@ -172,9 +165,11 @@ textarea{
 }
 
 .course-info{
-    padding:15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
-
 
 .course-info h3{
     font-size: 20px;
@@ -184,9 +179,32 @@ textarea{
 .course-info p{
     color:#000000;
     font-size: 16px;
-    margin: 8px 0;
+    margin: 12px 0;
 }
 
+.course-info a{
+    display: block;
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    background-color: #42a11c;
+    color: white;
+    cursor: pointer;
+}
+
+.course-card a:hover{
+    background-color: #2b3134;
+}
+
+.courses-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
 
 footer{
     background-color: #222222;
