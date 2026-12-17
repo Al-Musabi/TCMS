@@ -15,37 +15,30 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                 $User =mysqli_fetch_array($CheckUserIsExist);
                 if(password_verify($Pass,$User['Password']))
                     {
-                        $UserID =$User['UserID'];
-                        $_SESSION['Full_Name'] =$User['FullName'];
-                        $_SESSION['Password'] =$User['Password'];
-                        $_SESSION['E_mail'] =$User['Email'];
-                        $_SESSION['Role'] =$User['Role'];
-                        $_SESSION['Phone'] =$User['Phone'];
+                        $_SESSION['User_ID']   = $User['UserID'];
+                        $_SESSION['Full_Name'] = $User['FullName'];
+                        $_SESSION['E_mail']    = $User['Email'];
+                        $_SESSION['Role']      = $User['Role'];
                         
                         switch($User['Role'])
                         {
                             case 'Admin':
-                                $QuickQuery ="Select AdminID from administers where UserID ='$UserID'";
-                                $AdminID =mysqli_query($conn,$QuickQuery);
-                                $_SESSION['Admin_ID'] =$AdminID;
+
                                 header("Location: ../Admin/dashboard.php");
                                 exit();
                                 break;
 
                             case 'Instructor':
-                                $QuickQuery ="Select * from instructor where UserID ='$UserID'";
-                                $Instructor =mysqli_fetch_array(mysqli_query($conn,$QuickQuery));
-                                $_SESSION['Instructor_ID'] =$Instructor['InstructorID'];
-                                
+                                $UserID = $User['UserID'];
+                                $_SESSION['Instructor_ID'] ="Select InstructorID from Instructor where UserID='$UserID'";
                                 header("Location: ../Instructor/dashboard.php");
-                               
                                 exit();
                                 break;
                                 
                             case 'Student':
                                  $_SESSION['User_ID'] =$User['UserID'];
                                 // header("Location: ../Instructor/dashboard.php"); in the future
-                                header("Location: index.php");
+                                header("Location:index.php");
                                 exit();
                                 break;
 

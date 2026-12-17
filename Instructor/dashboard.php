@@ -1,6 +1,6 @@
 <?php
     session_start();
-    if(!isset($_SESSION['Instructor_ID']))
+    if(!isset($_SESSION['E_mail']) || $_SESSION['Role'] !== 'Instructor')
         {
             header("Location:../public/LoginPage.php");
             exit();
