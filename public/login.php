@@ -30,7 +30,9 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
 
                             case 'Instructor':
                                 $UserID = $User['UserID'];
-                                $_SESSION['Instructor_ID'] ="Select InstructorID from Instructor where UserID='$UserID'";
+                                $queryTo = "Select InstructorID from Instructors where UserID='$UserID'";
+                                $result = mysqli_fetch_array(mysqli_query($conn,$queryTo));
+                                $_SESSION['Instructor_ID'] =$result['InstructorID'];
                                 header("Location: ../Instructor/dashboard.php");
                                 exit();
                                 break;

@@ -5,7 +5,7 @@ $page_title="Training Courses System";
 include '../includes/header.php';
 
 
-$GetAllCourses =mysqli_query($conn,"Select Name,Description,DurationHour,ImagePath,Price ,users.FullName As InstructorName FROM courses INNER JOIN instructor ON courses.InstructorID = instructor.InstructorID INNER JOIN users on instructor.UserID = users.UserID");
+$GetAllCourses =mysqli_query($conn,"Select Name,Description,DurationHour,ImagePath,Price ,users.FullName As InstructorName FROM courses INNER JOIN instructors ON courses.InstructorID = instructors.InstructorID INNER JOIN users on instructors.UserID = users.UserID");
 
 ?>
     

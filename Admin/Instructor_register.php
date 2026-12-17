@@ -31,7 +31,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
         mysqli_query($conn,$UserTableInsert);
         $InsertedID =mysqli_insert_id($conn);
 
-        $InstructorTableInsert ="Insert into instructor(Salary,UserID) 
+        $InstructorTableInsert ="Insert into instructors(Salary,UserID) 
         values('$Salary','$InsertedID')";
 
         

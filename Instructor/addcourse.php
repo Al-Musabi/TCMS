@@ -14,7 +14,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
         $CourseDescrption =mysqli_real_escape_string($conn,trim($_POST['coursedescrp']));
         
         $CourseQuery ="Insert into courses(Name,Description,DurationHour,ImagePath,Price,InstructorID)
-        values('$CourseName','$CourseDescrption','$CourseHour','$CourseImage','$CoursePrice','$InstructorID')";
+        values ('$CourseName','$CourseDescrption','$CourseHour','$CourseImage','$CoursePrice','$InstructorID')";
 
         if(mysqli_query($conn,$CourseQuery))
                 {
