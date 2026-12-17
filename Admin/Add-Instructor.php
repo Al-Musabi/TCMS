@@ -47,39 +47,49 @@
                 <h1>Add New Instructor</h1>
            </header>
 
-            <h2 style="padding: 20px 10px; color: rgb(124, 124, 124);">Add Instructor Info 🖋 :</h2>
-            <form action="Instructor_register.php" method="post">
-                <p>
-                    <label for="Full-Name">Full Name</label>
-                    <input type="text" name="fullname" id="Full-Name" required>
-                </p><br>
-
+            <section class="main-section">
+                <section>
+                    <form action="Instructor_register.php" method="post">
+                        <h2 style="padding: 20px 10px; color: rgb(124, 124, 124);">Add Instructor Info 🖋 :</h2>
+                        <p>
+                            <label for="Full-Name">Full Name</label>
+                            <input type="text" name="fullname" id="Full-Name" required>
+                        </p>
+        
+                        
+        
+                        <p>
+                            <label for="Email">Email</label>
+                            <input type="email" id="Email" name="email" placeholder="Example@gmail.com" required>
+                        </p>
+        
+                        <p>
+                            <label for="Salary">Salary</label>
+                            <input type="text" name="salary" id="Salary">
+                        </p>
+        
+                        <p>
+                            <label for="Phone">Phone</label>
+                            <input type="tel" name="phone" id="Phone">
+                        </p>
+                        
+                        <p>
+                            <label for="Password">Password</label>
+                            <input type="password" id="Password" name="password" required>
+                        </p><br><hr>
+        
+                        <p>
+                            <input type="submit" value="Submit Data">
+                        </p>
+                    </form>
+                </section>
+                <section class="Instructor-Section">
+                    <p>In this section we will display information about the instructors.</p>
+                </section>
                 
 
-                <p>
-                    <label for="Email">Email</label>
-                    <input type="email" id="Email" name="email" placeholder="Example@gmail.com" required>
-                </p><br>
-
-                <p>
-                    <label for="Salary">Salary</label>
-                    <input type="text" name="salary" id="Salary">
-                </p><br>
-
-                <p>
-                    <label for="Phone">Phone</label>
-                    <input type="tel" name="phone" id="Phone">
-                </p><br>
-                
-                <p>
-                    <label for="Password">Password</label>
-                    <input type="password" id="Password" name="password" required>
-                </p><br>
-
-                <p>
-                    <input type="submit" value="Submit Data">
-                </p>
-            </form>
+            </section>
+            
         </section>
     </main>
 

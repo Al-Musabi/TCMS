@@ -71,10 +71,54 @@ aside nav a.active{
     color:#1e40af;
     font-weight:bold ;
 }
+form{
+    padding: 20px;
+    border: 2px solid #dddee0;
+    margin-right: 40px;
+    border-radius: 8px;
+}
+label{
+    font-weight: bold;
+    display: inline-block;
+    width: 140px;
+    margin-bottom: 14px;
+}
+input{
+    width: 250px;
+    font-size: medium;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type ="submit"]
+{
+    width: 400;
+    margin-left: 80px;
+    background-color: rgb(84, 142, 27);
+    cursor: pointer;
+}
+input[type ="submit"]:hover{
+    background-color: darkgreen;
+    color: rgb(173, 168, 168);
+}
+
+.main-section{
+    flex: 1;
+    display: grid;
+    grid-template-columns: 550px 1fr;
+}
+
+.Instructor-Section{
+    border: 1px solid #ddd;
+    text-align: center;
+    border-radius: 4px;
+}
 
 .statistics{
     display: grid;
     grid-template-columns: repeat(4,1fr);
+    text-align: center;
     gap: 20px;
 }
 

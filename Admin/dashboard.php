@@ -74,7 +74,7 @@
                 </section>
 
                 <section class="recent-enrollments">
-
+                    
                 </section>
 
                 <section class="recent-courses">
@@ -83,10 +83,12 @@
            </section>
 
         </section>
+
     </main>
 
     <footer>
         <p>&copy 2026 Training System All right reserved</p>
     </footer>
+    
 </body>
 </html>
