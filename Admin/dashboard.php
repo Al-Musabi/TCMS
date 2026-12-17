@@ -1,8 +1,8 @@
 <?php
     session_start();
-    if(!isset($_SESSION['E_mail']))
+    if(!isset($_SESSION['Admin_ID']))
         {
-            header("Location:LoginPage.php");
+            header("Location:../public/LoginPage.php");
             exit();
         }
 ?>
@@ -28,24 +28,36 @@
             <nav >
                 <ul>
                     <li>
-                        <a href="dashboard.php" class="active">Dashboard</a>
+                        <a href="dashboard.php"  class="sidebar-link" id="active">
+                        <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">    
+                        Dashboard</a>
                     </li>
                     <li>
-                        <a href="#">Courses</a>
+                        <a href="#" class="sidebar-link">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Courses</a>
                     </li>
                     <li>
-                        <a href="Add-Instructor.php">Instructors</a>
+                        <a href="Add-Instructor.php" class="sidebar-link">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Instructors</a>
                     </li>
                     <li>
-                        <a href="#">Students</a>
+                        <a href="#" class="sidebar-link">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Students</a>
                     </li>
                 </ul>
                 <ul class="sidebar-bottom">
                     <li>
-                        <a href="#">Setting</a>
+                        <a href="#" class="sidebar-link">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Setting</a>
                     </li>
                     <li>
-                        <a href="#">Log Out</a>
+                        <a href="logout.php" class="sidebar-link">
+                            <img src="../assets/icons/log-out.svg" alt="" class="sidebar-icon">
+                            Log Out</a>
                     </li>
                 </ul>
             </nav>

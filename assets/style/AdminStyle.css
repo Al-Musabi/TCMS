@@ -89,7 +89,7 @@ aside nav a:hover{
     color:#1e293b
 }
 
-aside nav a.active{
+aside nav a#active{
     background-color: #e2e8f0;
     color:#1e40af;
     font-weight:bold ;
@@ -99,6 +99,16 @@ form{
     border: 2px solid #dddee0;
     margin-right: 40px;
     border-radius: 8px;
+}
+
+.sidebar-link{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.sidebar-link img{
+    width: 24px;
+    height: 24px;
 }
 label{
     font-weight: bold;
@@ -126,8 +136,8 @@ input[type ="submit"]:hover{
     color: rgb(173, 168, 168);
 }
 .sidebar-icon{
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
 }
 .main-section{
     flex: 1;

@@ -16,10 +16,10 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
         $CourseQuery ="Insert into courses(Name,Description,DurationHour,ImagePath,Price,InstructorID)
         values('$CourseName','$CourseDescrption','$CourseHour','$CourseImage','$CoursePrice','$InstructorID')";
 
-        if( mysqli_query($conn,$CourseQuery))
+        if(mysqli_query($conn,$CourseQuery))
                 {
                     echo "<script> alert('Insert New Course done sucessfully');
-                    window.location.href='../public/index.php';
+                    window.location.href='../public/logout.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');

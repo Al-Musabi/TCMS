@@ -15,7 +15,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                 $User =mysqli_fetch_array($CheckUserIsExist);
                 if(password_verify($Pass,$User['Password']))
                     {
-                        
+                        $UserID =$User['UserID'];
                         $_SESSION['Full_Name'] =$User['FullName'];
                         $_SESSION['Password'] =$User['Password'];
                         $_SESSION['E_mail'] =$User['Email'];
@@ -25,13 +25,15 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
                         switch($User['Role'])
                         {
                             case 'Admin':
-                                $_SESSION['User_ID'] =$User['UserID'];
+                                $QuickQuery ="Select AdminID from administers where UserID ='$UserID'";
+                                $AdminID =mysqli_query($conn,$QuickQuery);
+                                $_SESSION['Admin_ID'] =$AdminID;
                                 header("Location: ../Admin/dashboard.php");
                                 exit();
                                 break;
 
                             case 'Instructor':
-                                $QuickQuery ="Select InstructorID from instructor";
+                                $QuickQuery ="Select * from instructor where UserID ='$UserID'";
                                 $Instructor =mysqli_fetch_array(mysqli_query($conn,$QuickQuery));
                                 $_SESSION['Instructor_ID'] =$Instructor['InstructorID'];
                                 
