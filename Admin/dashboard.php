@@ -25,22 +25,22 @@
                 <ul>
                     <li>
                         <a href="dashboard.php"  class="sidebar-link" id="active">
-                        <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">    
+                        <img src="../assets/icons/house.svg" alt="" class="sidebar-icon">    
                         Dashboard</a>
                     </li>
                     <li>
                         <a href="#" class="sidebar-link">
-                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            <img src="../assets/icons/radio.svg" alt="" class="sidebar-icon">
                             Courses</a>
                     </li>
                     <li>
-                        <a href="Add-Instructor.php" class="sidebar-link">
-                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                        <a href="instructor.php" class="sidebar-link">
+                            <img src="../assets/icons/instructor.svg" alt="" class="sidebar-icon">
                             Instructors</a>
                     </li>
                     <li>
                         <a href="#" class="sidebar-link">
-                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            <img src="../assets/icons/student.svg" alt="" class="sidebar-icon">
                             Students</a>
                     </li>
                 </ul>
@@ -51,7 +51,7 @@
                             Setting</a>
                     </li>
                     <li>
-                        <a href="logout.php" class="sidebar-link">
+                        <a href="../public/logout.php" class="sidebar-link">
                             <img src="../assets/icons/log-out.svg" alt="" class="sidebar-icon">
                             Log Out</a>
                     </li>

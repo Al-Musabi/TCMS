@@ -42,7 +42,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');
-                    window.location.href ='Add-Instructor.php';
+                    window.location.href ='instructor.php';
                     </script>";
                 }
             mysqli_close($conn);
