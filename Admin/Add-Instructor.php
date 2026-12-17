@@ -26,16 +26,36 @@
             <nav >
                 <ul>
                     <li>
-                        <a href="dashboard.php">Dashboard</a>
+                        <a href="dashboard.php">
+                        <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">    
+                        Dashboard</a>
                     </li>
                     <li>
-                        <a href="#">Courses</a>
+                        <a href="#">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Courses</a>
                     </li>
                     <li>
-                        <a href="Add-Instructor.php" class="active">Instructors</a>
+                        <a href="Add-Instructor.php" class="active">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Instructors</a>
                     </li>
                     <li>
-                        <a href="#">Students</a>
+                        <a href="#">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Students</a>
+                    </li>
+                </ul>
+                <ul class="sidebar-bottom">
+                    <li>
+                        <a href="#">
+                            <img src="../assets/icons/settings.svg" alt="" class="sidebar-icon">
+                            Setting</a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="../assets/icons/log-out.svg" alt="" class="sidebar-icon">
+                            Log Out</a>
                     </li>
                 </ul>
             </nav>
@@ -88,7 +108,8 @@
                 </section>
                 
 
-            </section>
+            </section><hr>
+            
             
         </section>
     </main>

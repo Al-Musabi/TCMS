@@ -40,6 +40,14 @@
                         <a href="#">Students</a>
                     </li>
                 </ul>
+                <ul class="sidebar-bottom">
+                    <li>
+                        <a href="#">Setting</a>
+                    </li>
+                    <li>
+                        <a href="#">Log Out</a>
+                    </li>
+                </ul>
             </nav>
         </aside>
 
