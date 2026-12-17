@@ -1,10 +1,6 @@
 <?php
-    session_start();
-    if(!isset($_SESSION['E_mail']) || $_SESSION['Role'] !== 'Instructor')
-        {
-            header("Location:../public/LoginPage.php");
-            exit();
-        }
+    $requiredRole = 'Instructor';
+    require_once('../auth/auth_check.php');
 ?>
 
 <!DOCTYPE html>
